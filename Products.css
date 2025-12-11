@@ -1,0 +1,340 @@
+ .big-text {
+            font-size: 17px;
+            font-weight: 500;
+
+        }
+
+        .navbar-nav .nav-link.big-text:hover {
+            color: #E016AC !important;
+        }
+
+        .headerdiv2 {
+            margin-top: 20px;
+            border-top: 1px solid black;
+            display: flex;
+            white-space: nowrap;
+            /* Keep items in one row */
+            overflow-x: scroll;
+            /* Enable horizontal scroll */
+            overflow-y: hidden;
+            -webkit-overflow-scrolling: touch;
+            /* Smooth scrolling in mobile */
+            scrollbar-width: none;
+            /* Firefox hide scrollbar */
+        }
+
+        .headerdiv2::-webkit-scrollbar {
+            display: none;
+            /* Chrome/Safari hide scrollbar */
+        }
+
+        .box {
+            padding: 0px 20px;
+            height: 50px;
+            flex-shrink: 0;
+        }
+
+        .box h4 {
+            margin: 0;
+            padding: 15px 0;
+            font-size: 17px;
+            font-weight: 500;
+        }
+
+        .headerdiv2 .box a {
+            text-decoration: none;
+            color: #878484;
+        }
+
+        .headerdiv2 .box a:hover h4 {
+            color: #E016AC;
+            cursor: pointer;
+        }
+
+        .sortby {
+            border: 1px solid rgb(230, 226, 226);
+            padding-left: 40px;
+            border-radius: 5px;
+            margin-bottom: 12px;
+            line-height: 0.0;
+            font-family: 'Gill Sans';
+        }
+
+        .filters {
+            border: 1px solid rgb(230, 226, 226);
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .subfilters {
+            margin: 10px;
+            border-bottom: 1px solid rgb(165, 163, 163);
+            padding-left: 10;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            color: rgb(68, 68, 68);
+            text-decoration: none;
+            display: block;
+            /* makes the whole row clickable */
+        }
+
+        .subfilters h2,
+        .subfilters h3,
+        .subfilters h4 {
+            margin: 0;
+            font-size: 20px;
+            font-family: 'Gill Sans';
+        }
+
+        /* MAIN LAYOUT */
+        .main-container {
+            display: flex;
+            width: 100%;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        /* LEFT FILTER SECTION */
+        .filters-section {
+            width: 25%;
+            min-width: 220px;
+            border-right: 1px solid #ddd;
+            padding-right: 20px;
+        }
+
+        .filters-section a {
+            text-decoration: none;
+            color: black;
+        }
+
+        /* RIGHT PRODUCTS SECTION */
+        .products-section {
+            width: 75%;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        /* PRODUCT CARD */
+        .product-card {
+            width: calc(25% - 20px);
+            /* 4 per row */
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 10px;
+            text-align: center;
+            background: white;
+        }
+
+        .product-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .rating {
+            color: green;
+            font-weight: 600;
+        }
+
+        /* ---------------------------------------- */
+        /* RESPONSIVE BREAKPOINTS */
+        /* ---------------------------------------- */
+
+        /* 3 cards per row (laptops/tablets landscape) */
+        @media (max-width: 1200px) {
+            .product-card {
+                width: calc(33.33% - 20px);
+            }
+        }
+
+        /* 2 cards per row (tablets) */
+        @media (max-width: 900px) {
+            .product-card {
+                width: calc(50% - 20px);
+            }
+        }
+
+        /* Filters move on TOP — mobile screens */
+        @media (max-width: 768px) {
+            .main-container {
+                flex-direction: column;
+            }
+
+            .filters-section {
+                width: 100%;
+                border-right: none;
+                border-bottom: 1px solid #ddd;
+                padding-bottom: 20px;
+            }
+
+            .products-section {
+                width: 100%;
+                padding-top: 20px;
+            }
+        }
+
+        /* 1 card per row (small phones) */
+        @media (max-width: 500px) {
+            .product-card {
+                width: 100%;
+            }
+        }
+
+
+        /* .hello{
+        display:flex;
+        flex-wrap:wrap;
+        gap:5%;
+        border:2px solid black;
+       }
+       .rightsubdiv {
+            border: 1px solid black;
+            border-radius: 5px;
+            width: 40%;
+            height: auto;
+            line-height: 0.4;
+            padding-bottom: 0px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+
+        .delivery {
+            background-color: #ecebe9;
+            color: #53524f;
+            padding: 8px 8px;
+            border-radius: 20px;
+            border: 1px solid #ffeeba;
+            font-size: 12px;
+            width: 35%;
+        }
+
+        .rating {
+            background-color: #059033;
+            color: #ffffff;
+            padding: 8px 10px;
+            border-radius: 20px;
+            border: 1px solid #ffeeba;
+            font-size: 20px;
+            font-weight: bold;
+            width: 16%;
+        }
+
+        .productname {
+            color: rgb(146, 143, 143);
+        }
+
+        .details {
+            padding-left: 10px;
+            line-height: 0.2;
+        }
+
+        .pdiv {
+            margin-left: 9px;
+
+        }*/
+        /*    .rightsubdiv {
+    border: 1px solid black;
+    border-radius: 5px;
+    width: 23%;          
+    height: auto;
+    margin-right: 20px;
+    line-height: 0.4;
+    padding-bottom: 0;
+}
+
+.delivery {
+    background-color: #ecebe9;
+    color: #53524f;
+    padding: 8px 8px;
+    border-radius: 20px;
+    border: 1px solid #ffeeba;
+    font-size: 12px;
+    width: 35%;
+}
+
+.rating {
+    background-color: #059033;
+    color: #ffffff;
+    padding: 8px 10px;
+    border-radius: 20px;
+    border: 1px solid #ffeeba;
+    font-size: 20px;
+    font-weight: bold;
+    width: 16%;
+}
+
+.productname {
+    color: rgb(146, 143, 143);
+}
+
+.details {
+    padding-left: 10px;
+    line-height: 0.2;
+}
+
+.pdiv {
+    margin-left: 9px;
+}*/
+        .products-container {
+            display: flex;
+            flex-wrap: wrap;
+
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .product-card {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            height: auto;
+            overflow: hidden;
+            background: #fff;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-body img {
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+        }
+
+        .card-footer {
+            padding: 10px 10px 10px 30px;
+            text-align: start;
+        }
+
+        .card-footer h3 {
+            color: rgb(146, 143, 143);
+            font-size: 16px;
+            margin: 5px 0;
+        }
+
+        .card-footer h2 {
+            font-size: 18px;
+            margin: 5px 0;
+            color: black;
+        }
+
+        .card-footer h6 {
+            background-color: #ecebe9;
+            padding: 5px;
+            border-radius: 5px;
+            color: #3c3d3c;
+            margin: 5px 0;
+            width: 60%;
+        }
+
+        .rating {
+            font-weight: bold;
+            color: white;
+            background-color: #388e3c;
+            padding: 3px;
+            border-radius: 15px;
+            width: 20%;
+        }
